@@ -17,7 +17,6 @@
   </a>
 </p>
 
----
 
 ### 👨‍💻 Sobre mí
 
@@ -26,8 +25,6 @@
 - 🏢 Actualmente en **Intartif Security**, brindando **soporte TI empresarial** e implementando sistemas de **videovigilancia CCTV y seguridad electrónica**.
 - 💡 Combino la **infraestructura tecnológica y seguridad electrónica** con el **desarrollo de software a medida** para resolver necesidades reales de negocio.
 - 🤝 Disponible para **oportunidades en TI / Desarrollo** y **proyectos corporativos o consultoría independiente**.
-
----
 
 ### 🛠️ Lenguajes y Tecnologías
 
@@ -89,12 +86,11 @@
 ### 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=josejordan24&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=josejordan24&layout=compact&langs_count=8&theme=tokyonight" alt="Lenguajes más usados" />
+  <img src="https://streak-stats.demolab.com?user=josejordan24&theme=tokyonight&hide_border=true" alt="Racha de GitHub" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=josejordan24&theme=tokyonight&hide_border=true" alt="Racha de GitHub" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=josejordan24&theme=tokyo-night&hide_border=true" alt="Gráfica de Actividad de GitHub" />
 </p>
 
 ---
