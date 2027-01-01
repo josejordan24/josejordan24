@@ -31,12 +31,26 @@
 
 ### 🛠️ Lenguajes y Tecnologías
 
-<p align="center">
+**Lenguajes de Programación**
+<p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,java,cs,c,cpp,php,bash,mysql,html,css,git,github,linux,windows,vscode" />
+    <img src="https://skillicons.dev/icons?i=js,ts,java,cs,c,cpp,php,bash" />
   </a>
 </p>
 
+**Desarrollo Web y Bases de Datos**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,mysql" />
+  </a>
+</p>
+
+**Sistemas Operativos, Control de Versiones y Herramientas**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,windows,git,github,vscode" />
+  </a>
+</p>
 ---
 
 ### 🔐 Infraestructura, Redes & Seguridad Electrónica
@@ -75,8 +89,12 @@
 ### 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO_GITHUB&layout=compact&langs_count=8&theme=tokyonight"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=josejordan24&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=josejordan24&layout=compact&langs_count=8&theme=tokyonight" alt="Lenguajes más usados" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=josejordan24&theme=tokyonight&hide_border=true" alt="Racha de GitHub" />
 </p>
 
 ---
