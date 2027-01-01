@@ -1,46 +1,86 @@
-# ¡Hola! Soy JOSE JORDAN CASTILLO 👋
+<h1 align="center">Hola 👋, soy José Antonio Jordan Castillo</h1>
+<h3 align="center">Tecnólogo en Análisis de Sistemas | Soporte TI & Infraestructura | 8x Certified Dahua | Desarrollo de Software</h3>
 
-**[Tu Rol o Especialidad — ej: Desarrollador Full Stack | Especialista en Automatización | Estudiante de Ingeniería]** apasionado por crear soluciones prácticas y escalables.
-
-- 🔭 Actualmente trabajo en **[Nombre de tu proyecto actual o empresa]**.
-- 🌱 Estoy profundizando en **[Tecnología o área que estás aprendiendo]**.
-- 💬 Puedes preguntarme sobre **[Tema 1, Tema 2, Tema 3]**.
-- 📫 Cómo contactarme: **[tu-correo@ejemplo.com]** | **[LinkedIn](https://linkedin.com/in/tu-usuario)**
-
----
-
-### 🛠️ Tecnologías y herramientas
-
-**Lenguajes:**  
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,kubernetes,docker,c,vim" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00A8E8&center=true&vCenter=true&width=700&lines=Tecn%C3%B3logo+en+An%C3%A1lisis+de+Sistemas+%F0%9F%92%BB;Soporte+TI+Empresarial+%26+Redes+%F0%9F%94%A7;Especialista+Certificado+Dahua+(CCTV%2C+Access%2C+Alarms)+%F0%9F%9B%A1%EF%B8%8F;Desarrollo+Web%2C+Sistemas+de+Gesti%C3%B3n+%26+Automatizaci%C3%B3n+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="mailto:josejordancastilloec@gmail.com">
+    <img src="https://img.shields.io/badge/Email-josejordancastilloec%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://wa.me/593985481106">
+    <img src="https://img.shields.io/badge/WhatsApp-0985481106-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/TU_USUARIO_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-**Frameworks y librerías:**  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-
-**Bases de datos y herramientas:**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
-### 🚀 Proyectos destacados
+### 👨‍💻 Sobre mí
 
-- **[Nombre del Proyecto 1](https://github.com/tu-usuario/repo-1)** — Breve descripción de qué problema resuelve y en qué está construido.
-- **[Nombre del Proyecto 2](https://github.com/tu-usuario/repo-2)** — Breve descripción de qué problema resuelve y en qué está construido.
-- **[Nombre del Proyecto 3](https://github.com/tu-usuario/repo-3)** — Breve descripción de qué problema resuelve y en qué está construido.
+- 📍 Radicado en **Machala, El Oro - Ecuador** 🇪🇨
+- 🎓 **Tecnólogo en Análisis de Sistemas** (Instituto Superior Tecnológico Ismael Pérez Pazmiño).
+- 🏢 Actualmente en **Intartif Security**, brindando **soporte TI empresarial** e implementando sistemas de **videovigilancia CCTV y seguridad electrónica**.
+- 💡 Combino la **infraestructura tecnológica y seguridad electrónica** con el **desarrollo de software a medida** para resolver necesidades reales de negocio.
+- 🤝 Disponible para **oportunidades en TI / Desarrollo** y **proyectos corporativos o consultoría independiente**.
+
+---
+
+### 🛠️ Lenguajes y Tecnologías
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,ts,java,cs,c,cpp,php,bash,mysql,html,css,git,github,linux,windows,vscode" />
+  </a>
+</p>
+
+---
+
+### 🔐 Infraestructura, Redes & Seguridad Electrónica
+
+- 🌐 **Redes y Conectividad:** Cableado estructurado, enlaces inalámbricos punto a punto en torres, respaldo y recuperación de datos empresariales.
+- 🛠️ **Soporte TI:** Mantenimiento preventivo y correctivo de equipos, diagnóstico de fallas, continuidad operativa y monitoreo 24/7.
+- 🦺 **Seguridad Ocupacional:** Certificado en **Prevención en Trabajo de Alturas (40h - MDT 2026)** y **Asistencia en Seguridad Industrial** (vigente hasta 2028).
+
+#### 🏆 Certificaciones Internacionales — Dahua Technology (Vigentes hasta 2028)
+| Código | Certificación |
+| :--- | :--- |
+| `DHCA-IPVSS` | IP Video Surveillance System Certified Associate |
+| `DHCA-HAVSS` | HD Analog Video Surveillance System Certified Associate |
+| `DHCA-WITHS` | Wireless Camera System Certified Associate |
+| `DHCA-ACS` | Access Control System Certified Associate |
+| `DHCA-VIS` | Video Intercom System Certified Associate |
+| `DHCA-IAS` | Intrusion Alarm System Certified Associate |
+| `DHCA-FAS` | Fire Alarm System Certified Associate |
+| `DHSA-MVS` | Mobile Vehicle System Certified Associate |
+
+---
+
+### 🚀 Portafolio de Proyectos Destacados
+
+| Proyecto | Descripción |
+| :--- | :--- |
+| 🛒 **Sistema de Ventas y Stock** | Control integral de inventario, facturación y gestión comercial. |
+| 🐾 **Sistema Control de Veterinaria** | Administración de pacientes, citas, historial y servicios veterinarios. |
+| 🎫 **App de Seguimiento de Incidencias** | Gestión de tickets, atención de reclamos y emisión de órdenes de trabajo. |
+| 🧑‍💼 **App Control de Asistencia (Administrativo)** | Registro y control de horarios para personal empresarial. |
+| 🎓 **App Control de Asistencia Escolar** | Seguimiento de asistencia de alumnos para instituciones educativas. |
+| 📱 **Catálogo Digital & Web Administrable** | Plataforma web moderna para exhibición de productos y autogestión de contenido. |
 
 ---
 
 ### 📊 Estadísticas de GitHub
 
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO_GITHUB&layout=compact&langs_count=8&theme=tokyonight"/>
+</p>
+
+---
+
+<p align="center">
+  ⚡ <i>"Integrando infraestructura, seguridad y código para crear soluciones tecnológicas confiables."</i>
+</p>
