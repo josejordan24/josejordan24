@@ -98,31 +98,36 @@
 <p align="center">
   ⚡ <i>"Integrando infraestructura, seguridad y código para crear soluciones tecnológicas confiables."</i>
 </p>
+
+---
+
 ### 🌐 Conéctate conmigo
 
 <p align="center">
   <a href="https://www.linkedin.com/in/TU_USUARIO_LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-1a1b26?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
   </a>
   <a href="https://wa.me/593985481106" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+    <img src="https://img.shields.io/badge/WhatsApp-1a1b26?style=for-the-badge&logo=whatsapp&logoColor=7aa2f7" alt="WhatsApp" />
   </a>
   <a href="mailto:josejordancastilloec@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Gmail-1a1b26?style=for-the-badge&logo=gmail&logoColor=7aa2f7" alt="Gmail" />
   </a>
   <a href="https://www.instagram.com/TU_USUARIO_INSTAGRAM" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-1a1b26?style=for-the-badge&logo=instagram&logoColor=7aa2f7" alt="Instagram" />
   </a>
   <a href="https://www.facebook.com/TU_USUARIO_FACEBOOK" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+    <img src="https://img.shields.io/badge/Facebook-1a1b26?style=for-the-badge&logo=facebook&logoColor=7aa2f7" alt="Facebook" />
   </a>
   <a href="https://www.tiktok.com/@TU_USUARIO_TIKTOK" target="_blank">
-    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+    <img src="https://img.shields.io/badge/TikTok-1a1b26?style=for-the-badge&logo=tiktok&logoColor=7aa2f7" alt="TikTok" />
   </a>
   <a href="https://www.youtube.com/@TU_USUARIO_YOUTUBE" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+    <img src="https://img.shields.io/badge/YouTube-1a1b26?style=for-the-badge&logo=youtube&logoColor=7aa2f7" alt="YouTube" />
   </a>
   <a href="https://x.com/TU_USUARIO_X" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+    <img src="https://img.shields.io/badge/X-1a1b26?style=for-the-badge&logo=x&logoColor=7aa2f7" alt="X" />
   </a>
 </p>
+
+---
